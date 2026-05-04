@@ -55,14 +55,14 @@ const Propuesta = () => {
             
             <div className="mb-8">
               <h3 className="font-semibold text-ink uppercase tracking-wider text-sm mb-4 border-b border-stone pb-2">Inversión inicial web completa</h3>
-              <p className="text-3xl font-serif text-ink mb-4">RD$145,000</p>
+              <p className="text-3xl font-serif text-ink mb-4">$600 USD</p>
               <ul className="space-y-2 text-sm text-muted-foreground list-disc pl-5">
                 <li>Diseño y desarrollo de página web completa.</li>
                 <li>Secciones: Home, Quiénes somos, Servicios, Contratación pública, Capacitaciones, Artículos, Contacto.</li>
                 <li>Formulario funcional y Botón de WhatsApp.</li>
                 <li>Diseño responsive para móvil.</li>
                 <li>Optimización básica SEO e integración con redes sociales.</li>
-                <li>Hosting y Dominio por 2 años, SSL / seguridad básica.</li>
+                <li>Hosting y Dominio .com por 2 años, SSL / seguridad básica.</li>
                 <li>Carga de contenido inicial y ajustes finales.</li>
               </ul>
               <p className="text-xs text-muted-foreground mt-4 italic">* El correo corporativo se cotiza aparte dependiendo de la cantidad de usuarios.</p>
@@ -70,13 +70,14 @@ const Propuesta = () => {
 
             <div>
               <h3 className="font-semibold text-ink uppercase tracking-wider text-sm mb-4 border-b border-stone pb-2">Manejo de Redes Mensual Premium</h3>
-              <p className="text-3xl font-serif text-ink mb-4">RD$55,000 <span className="text-sm font-sans text-muted-foreground">/ mes</span></p>
+              <p className="text-3xl font-serif text-ink mb-4">$150 USD <span className="text-sm font-sans text-muted-foreground">/ mes</span></p>
               <ul className="space-y-2 text-sm text-muted-foreground list-disc pl-5">
                 <li>2 a 3 publicaciones semanales (8-12 piezas mensuales).</li>
                 <li>Posts institucionales, carruseles educativos, contenido de autoridad, Reels/videos cortos.</li>
                 <li>Copywriting de cada publicación y Diseño gráfico.</li>
                 <li>Calendario mensual de contenido.</li>
                 <li><strong>1 sesión mensual de grabación de video y fotos.</strong></li>
+                <li>Actualización mensual de su página de blog o artículos.</li>
                 <li>Edición básica de videos y adaptación a diferentes redes.</li>
               </ul>
             </div>
@@ -90,24 +91,25 @@ const Propuesta = () => {
             
             <div className="mb-8">
               <h3 className="font-semibold text-ink uppercase tracking-wider text-sm mb-4 border-b border-stone pb-2">Inversión inicial web completa</h3>
-              <p className="text-3xl font-serif text-ink mb-4">RD$125,000</p>
+              <p className="text-3xl font-serif text-ink mb-4">$400 USD</p>
               <ul className="space-y-2 text-sm text-muted-foreground list-disc pl-5">
                 <li>Página web completa con diseño profesional.</li>
                 <li>Secciones principales y formulario / WhatsApp.</li>
                 <li>Diseño responsive y SEO básico.</li>
-                <li>Hosting y Dominio por 2 años.</li>
+                <li>Hosting y Dominio .com por 2 años.</li>
                 <li>Carga inicial de contenido.</li>
               </ul>
             </div>
 
             <div>
               <h3 className="font-semibold text-ink uppercase tracking-wider text-sm mb-4 border-b border-stone pb-2">Manejo de Redes Mensual Eficiente</h3>
-              <p className="text-3xl font-serif text-ink mb-4">RD$35,000 <span className="text-sm font-sans text-muted-foreground">/ mes</span></p>
+              <p className="text-3xl font-serif text-ink mb-4">$100 USD <span className="text-sm font-sans text-muted-foreground">/ mes</span></p>
               <ul className="space-y-2 text-sm text-muted-foreground list-disc pl-5">
                 <li>2 publicaciones semanales (8 piezas mensuales).</li>
                 <li>Posts profesionales, carruseles educativos, frases de autoridad.</li>
                 <li>Videos tipo reel con imágenes de stock y voz en off enviada.</li>
                 <li>Diseño, copywriting y calendario mensual.</li>
+                <li>Actualización mensual de su página de blog o artículos.</li>
                 <li className="text-ink/60"><em>* No incluye sesión mensual de grabación, fotos ni producción presencial.</em></li>
               </ul>
             </div>
