@@ -1,0 +1,137 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Nalda Lizardo Legal Consulting — Design System
+   All colors MUST be HSL.
+   Palette:
+   - Ink Navy   #172B4D  → 218 53% 20%
+   - Petroleum  #23435F  → 209 47% 25%
+   - Ivory      #F7F4EE  → 39 33% 95%
+   - Stone      #D9E0E8  → 212 23% 88%
+   - Text Gray  #5B6675  → 213 13% 41%
+   - Gold       #B79A6B  → 38 33% 57%
+   - Olive      #5E6F61  → 132 8% 40%
+*/
+
+@layer base {
+  :root {
+    --background: 39 33% 95%;
+    --foreground: 218 53% 20%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 218 53% 20%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 218 53% 20%;
+
+    --primary: 218 53% 20%;
+    --primary-foreground: 39 33% 95%;
+
+    --secondary: 209 47% 25%;
+    --secondary-foreground: 39 33% 95%;
+
+    --muted: 212 23% 88%;
+    --muted-foreground: 213 13% 41%;
+
+    --accent: 38 33% 57%;
+    --accent-foreground: 218 53% 20%;
+
+    --olive: 132 8% 40%;
+
+    --destructive: 0 70% 45%;
+    --destructive-foreground: 39 33% 95%;
+
+    --border: 212 18% 84%;
+    --input: 212 18% 84%;
+    --ring: 38 33% 57%;
+
+    --radius: 0.25rem;
+
+    --ivory: 39 33% 95%;
+    --ivory-deep: 38 28% 92%;
+    --ink: 218 53% 20%;
+    --ink-soft: 209 47% 25%;
+    --stone: 212 23% 88%;
+    --gold: 38 33% 57%;
+
+    --shadow-soft: 0 20px 60px -30px hsl(218 53% 20% / 0.18);
+    --shadow-card: 0 1px 0 hsl(212 23% 88% / 0.8);
+
+    --gradient-ink: linear-gradient(180deg, hsl(218 53% 20%) 0%, hsl(209 47% 25%) 100%);
+
+    --sidebar-background: 39 33% 95%;
+    --sidebar-foreground: 218 53% 20%;
+    --sidebar-primary: 218 53% 20%;
+    --sidebar-primary-foreground: 39 33% 95%;
+    --sidebar-accent: 212 23% 88%;
+    --sidebar-accent-foreground: 218 53% 20%;
+    --sidebar-border: 212 18% 84%;
+    --sidebar-ring: 38 33% 57%;
+  }
+
+  .dark {
+    --background: 218 53% 10%;
+    --foreground: 39 33% 95%;
+    --card: 218 53% 12%;
+    --card-foreground: 39 33% 95%;
+    --popover: 218 53% 12%;
+    --popover-foreground: 39 33% 95%;
+    --primary: 39 33% 95%;
+    --primary-foreground: 218 53% 20%;
+    --secondary: 209 47% 25%;
+    --secondary-foreground: 39 33% 95%;
+    --muted: 209 30% 18%;
+    --muted-foreground: 212 18% 70%;
+    --accent: 38 33% 57%;
+    --accent-foreground: 218 53% 20%;
+    --border: 209 30% 22%;
+    --input: 209 30% 22%;
+    --ring: 38 33% 57%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-feature-settings: "ss01", "cv11";
+  }
+
+  h1, h2, h3, h4 {
+    @apply font-serif text-ink;
+    letter-spacing: -0.01em;
+  }
+}
+
+@layer components {
+  .container-editorial {
+    @apply mx-auto w-full max-w-[1240px] px-6 md:px-10;
+  }
+
+  .eyebrow {
+    @apply text-[11px] tracking-[0.22em] uppercase font-medium text-accent;
+  }
+
+  .rule {
+    @apply h-px w-12 bg-accent;
+  }
+
+  .link-underline {
+    @apply relative inline-flex items-center gap-2 text-ink;
+  }
+  .link-underline::after {
+    content: "";
+    @apply absolute left-0 -bottom-1 h-px w-full bg-accent scale-x-0 origin-left transition-transform duration-300;
+  }
+  .link-underline:hover::after {
+    @apply scale-x-100;
+  }
+}
